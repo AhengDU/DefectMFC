@@ -1,0 +1,6 @@
+Windows 10 or later
+Visual Studio 2022
+MSVC v143 toolset
+Windows 10 SDK
+MFC components for C++ desktop development
+OpenCV 4.x for Windows
